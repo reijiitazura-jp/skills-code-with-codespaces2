@@ -1,2 +1,2 @@
-print("Hello SENA Your World is Amazing!")
+print("Hello World!")
 
